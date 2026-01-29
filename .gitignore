@@ -1,0 +1,41 @@
+# PHP
+*.php.bak
+.DS_Store
+.vscode/
+*.swp
+*.swo
+*~
+
+# Node/npm (if applicable)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build/Cache
+.cache/
+build/
+dist/
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# XAMPP specific
+*.cache
+.ftpignore
+
+# Large generated files (optional - comment out if you want to commit)
+content-source/*.html
+assets/img/*
+
+# Test files
+test-*.php
+
+# Temporary files
+*.tmp
+*.temp

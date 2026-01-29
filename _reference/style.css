@@ -1,0 +1,121 @@
+
+/* 
+  Wellspring Wellness - Digital Injury Library Custom Styles
+  To be included in the /injury-library/ directory
+*/
+
+:root {
+    --wellspring-teal: #009688;
+    --wellspring-dark-green: #004d40;
+    --wellspring-slate: #f8fafc;
+}
+
+body {
+    background-color: var(--wellspring-slate);
+    color: #1e293b;
+}
+
+/* Sidebar Styling */
+.sidebar-container {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1);
+}
+
+.sidebar-header {
+    background-color: var(--wellspring-dark-green);
+    color: white;
+    padding: 1.25rem;
+    font-weight: 700;
+}
+
+.sidebar-section-btn {
+    width: 100%;
+    background: #f8fafc;
+    border: none;
+    border-bottom: 1px solid #f1f5f9;
+    padding: 1rem 1.25rem;
+    text-align: left;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sidebar-sub-item {
+    padding: 0.75rem 2rem;
+    font-size: 0.9rem;
+    color: #475569;
+    cursor: pointer;
+    border: none;
+    background: none;
+    width: 100%;
+    text-align: left;
+    font-weight: 600;
+}
+
+.sidebar-article-link {
+    padding: 0.5rem 3rem;
+    font-size: 0.8rem;
+    color: #64748b;
+    display: block;
+    text-decoration: none;
+    border-left: 4px solid transparent;
+}
+
+.sidebar-article-link.active {
+    background-color: #f0fdfa;
+    color: var(--wellspring-teal);
+    font-weight: 700;
+    border-left-color: var(--wellspring-teal);
+}
+
+/* Need Help Box */
+.help-box {
+    margin-top: 1rem;
+    background-color: var(--wellspring-teal);
+    color: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.help-box button {
+    background: white;
+    color: var(--wellspring-teal);
+    border: none;
+    padding: 0.75rem 1rem;
+    width: 100%;
+    border-radius: 4px;
+    font-weight: 700;
+    margin-top: 1rem;
+    cursor: pointer;
+}
+
+/* Article Styling */
+.article-title {
+    font-family: 'Playfair Display', serif;
+    color: #0f172a;
+    font-weight: 800;
+}
+
+.article-meta {
+    display: flex;
+    gap: 1.5rem;
+    font-size: 0.875rem;
+    color: #64748b;
+    margin-bottom: 2rem;
+    border-top: 1px solid #f1f5f9;
+    padding-top: 1rem;
+}
+
+.prose h2 {
+    color: var(--wellspring-dark-green);
+    font-family: 'Playfair Display', serif;
+}

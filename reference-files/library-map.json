@@ -1,0 +1,26 @@
+
+{
+  "libraryName": "Wellspring Wellness Injury & Conditions Library",
+  "categories": [
+    { "name": "Ankle", "articles": ["Ankle Arthritis", "Ankle Sprain", "Achilles Tendonitis"] },
+    { "name": "Arthritis", "articles": ["Osteoarthritis", "Rheumatoid Arthritis", "Psoriatic Arthritis"] },
+    { "name": "Upper Back and Neck", "articles": ["Whiplash", "Cervical Disc Herniation", "Neck Strain"] },
+    { "name": "Mid Back", "articles": ["Thoracic Outlet Syndrome", "Rib Dysfunction", "Postural Syndrome"] },
+    { "name": "Lower Back", "articles": ["Sciatica", "Lumbar Disc Herniation", "Spondylolisthesis"] },
+    { "name": "Cumulative Trauma", "articles": ["Carpal Tunnel Syndrome", "Bursitis", "Repetitive Strain Injury"] },
+    { "name": "Elbow", "articles": ["Tennis Elbow", "Golfer's Elbow", "Cubital Tunnel Syndrome"] },
+    { "name": "Fibromyalgia", "articles": ["Managing Chronic Pain", "Exercise and Fibromyalgia"] },
+    { "name": "Foot", "articles": ["Plantar Fasciitis", "Morton's Neuroma", "Flat Feet"] },
+    { "name": "Hamstring", "articles": ["Hamstring Strain", "Tendonopathy"] },
+    { "name": "Hand", "articles": ["Trigger Finger", "De Quervain's Tenosynovitis"] },
+    { "name": "Head", "articles": ["Tension Headaches", "Concussion Recovery", "TMJ Disorder"] },
+    { "name": "Hip", "articles": ["Hip Impingement (FAI)", "Labral Tear", "Hip Bursitis"] },
+    { "name": "Knee", "articles": ["ACL Tear", "Meniscus Tear", "Patellofemoral Pain Syndrome"] },
+    { "name": "Muscle Injury", "articles": ["Quadriceps Strain", "Calf Strain", "Muscle Contusion"] },
+    { "name": "Osteoporosis", "articles": ["Fall Prevention", "Bone Density Exercises"] },
+    { "name": "Pediatric", "articles": ["Sever's Disease", "Osgood-Schlatter Disease", "Scoliosis"] },
+    { "name": "Shoulder", "articles": ["Rotator Cuff Tear", "Frozen Shoulder", "Shoulder Impingement"] },
+    { "name": "Tendonitis", "articles": ["Patellar Tendonitis", "Supraspinatus Tendonitis"] },
+    { "name": "Wrist", "articles": ["Wrist Sprain", "TFCC Tear", "Wrist Fracture Rehab"] }
+  ]
+}

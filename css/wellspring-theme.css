@@ -1,0 +1,467 @@
+/**
+ * Wellspring Wellness Theme Override
+ * 
+ * Custom CSS to override Hamilton Physio & Rehab theme with
+ * Wellspring Wellness brand colors:
+ * - Primary Teal: #009688
+ * - Dark Green: #004d40
+ * - Light Teal: #26a69a
+ * - Accent Gray: #f5f5f5
+ * 
+ * Usage: Add this link AFTER the main stylesheet:
+ * <link rel="stylesheet" href="/css/wellspring-theme.css">
+ */
+
+/* ============================================
+   SIDEBAR MENU STYLING
+   ============================================ */
+
+#ph_site_cat_menu {
+    background: transparent;
+    border-bottom: 3px solid #004d40;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+    box-sizing: border-box;
+    margin: 0 0 40px;
+    overflow: hidden;
+    text-align: left !important;
+    width: 100%;
+}
+
+#ph_site_cat_menu .header {
+    background: linear-gradient(135deg, #004d40 0%, #009688 100%);
+    background-color: #004d40;
+    border: 0;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    height: auto;
+    margin: 0;
+    padding: 20px 23px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 2px 4px rgba(0, 77, 64, 0.2);
+}
+
+#ph_site_cat_menu .header h3 {
+    margin: 0;
+    padding: 0;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Main Menu Items */
+#ph_site_cat_menu .item {
+    background: #009688;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+    padding: 0;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+#ph_site_cat_menu .item:hover {
+    background: #00897b;
+    box-shadow: inset 4px 0 0 #004d40;
+}
+
+#ph_site_cat_menu .item a {
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white"><path d="M7 10l5 5 5-5z"/></svg>') 95% center no-repeat;
+    background-size: 18px;
+    color: #ffffff;
+    display: block;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 35px;
+    padding-left: 23px;
+    padding-right: 40px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+#ph_site_cat_menu .item a:hover {
+    padding-left: 25px;
+}
+
+/* Submenu Items (First Level) */
+#ph_site_cat_menu .subitem {
+    background-color: #f5f5f5;
+    padding-left: 0;
+    border-top: 1px solid #e0e0e0;
+    transition: all 0.3s ease;
+}
+
+#ph_site_cat_menu .subitem a {
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 8" fill="%23009688"><circle cx="4" cy="4" r="2"/></svg>') no-repeat 8px 15px;
+    background-size: 8px;
+    color: #004d40;
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 38px;
+    padding-left: 28px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+#ph_site_cat_menu .subitem:hover {
+    background-color: #e8f5f4;
+}
+
+#ph_site_cat_menu .subitem a:hover {
+    color: #009688;
+    padding-left: 32px;
+    font-weight: 600;
+}
+
+#ph_site_cat_menu .subitem.subsel {
+    background-color: #e0f2f1;
+}
+
+#ph_site_cat_menu .subsel a {
+    color: #009688;
+    font-weight: 600;
+}
+
+/* Submenu Items (Second Level) */
+#ph_site_cat_menu .subsubitem {
+    background-color: #f5f5f5;
+    padding-left: 0;
+    border-top: 1px solid #efefef;
+}
+
+#ph_site_cat_menu .subsubitem a {
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 8" fill="%2326a69a"><rect x="3" y="3" width="2" height="2"/></svg>') no-repeat 12px 16px;
+    background-size: 6px;
+    color: #424242;
+    display: block;
+    font-size: 13px;
+    line-height: 36px;
+    padding-left: 32px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+#ph_site_cat_menu .subsubitem:hover {
+    background-color: #e0f2f1;
+}
+
+#ph_site_cat_menu .subsubitem a:hover {
+    color: #009688;
+    padding-left: 36px;
+    font-weight: 500;
+}
+
+#ph_site_cat_menu .subsubitem.subsubsel {
+    background-color: #dceaea;
+}
+
+#ph_site_cat_menu .subsubsel a {
+    color: #009688;
+    font-weight: 600;
+}
+
+#ph_site_cat_menu .footer {
+    clear: both;
+    font-size: 0;
+    margin: 0;
+    padding: 0;
+}
+
+/* ============================================
+   BUTTON & LINK STYLING
+   ============================================ */
+
+/* Primary Buttons */
+.psbox-line-submit input[type="button"],
+.psbox-line-submit input[type="submit"],
+button.btn-primary,
+a.btn-primary {
+    background: linear-gradient(135deg, #009688 0%, #004d40 100%) !important;
+    border: none !important;
+    color: #ffffff !important;
+    transition: all 0.3s ease;
+}
+
+.psbox-line-submit input[type="button"]:hover,
+.psbox-line-submit input[type="submit"]:hover,
+button.btn-primary:hover,
+a.btn-primary:hover {
+    background: linear-gradient(135deg, #00897b 0%, #00332c 100%) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 150, 136, 0.3);
+}
+
+/* Accent Links */
+a, .link {
+    color: #009688;
+    transition: color 0.2s ease;
+}
+
+a:hover, .link:hover {
+    color: #004d40;
+    text-decoration: underline;
+}
+
+/* ============================================
+   HEADER & NAVIGATION
+   ============================================ */
+
+header {
+    background: #ffffff;
+    border-bottom: 3px solid #009688;
+}
+
+nav a:hover,
+nav li:hover > a {
+    color: #009688 !important;
+    background-color: #f5f5f5;
+}
+
+nav li.active > a {
+    color: #009688 !important;
+    border-bottom: 3px solid #009688;
+}
+
+/* ============================================
+   FORM ELEMENTS
+   ============================================ */
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="phone"]:focus,
+textarea:focus,
+select:focus {
+    border-color: #009688 !important;
+    box-shadow: 0 0 0 2px rgba(0, 150, 136, 0.1) !important;
+}
+
+input[type="checkbox"]:checked,
+input[type="radio"]:checked {
+    accent-color: #009688;
+}
+
+/* ============================================
+   CARDS & BOXES
+   ============================================ */
+
+.psbox {
+    border: 1px solid #e0e0e0;
+    border-top: 4px solid #009688;
+}
+
+.psbox-header {
+    background: linear-gradient(135deg, #f5f5f5 0%, #eeeeee 100%);
+    border-bottom: 2px solid #009688;
+    color: #004d40;
+    font-weight: 600;
+}
+
+.psbox-button span {
+    background: #009688 !important;
+    color: #ffffff !important;
+    border: 1px solid #009688 !important;
+}
+
+.psbox-button span:hover {
+    background: #00897b !important;
+    border-color: #00897b !important;
+}
+
+/* ============================================
+   BREADCRUMB
+   ============================================ */
+
+.site-body-nav,
+#ph_site_nav_history {
+    border-bottom: 2px solid #e0f2f1;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+#ph_site_nav_history .item a {
+    color: #009688;
+    font-weight: 500;
+}
+
+#ph_site_nav_history .item a:hover {
+    color: #004d40;
+    text-decoration: underline;
+}
+
+/* ============================================
+   HEADINGS
+   ============================================ */
+
+h1, h2, h3, h4, h5, h6 {
+    color: #004d40;
+}
+
+h1 {
+    border-bottom: 3px solid #009688;
+    padding-bottom: 10px;
+}
+
+.site-title h1 {
+    color: #004d40;
+    font-weight: 700;
+}
+
+/* ============================================
+   SIDEBAR STYLING
+   ============================================ */
+
+.site-body-sidebar {
+    background: #ffffff;
+    border-left: 4px solid #009688;
+    padding: 15px;
+}
+
+.site-body-sidebar h2,
+.site-body-sidebar h3 {
+    color: #004d40;
+    border-bottom: 2px solid #e0f2f1;
+    padding-bottom: 10px;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+
+footer,
+.footer {
+    background: #004d40;
+    color: #ffffff;
+    border-top: 4px solid #009688;
+}
+
+footer a,
+.footer a {
+    color: #26a69a;
+}
+
+footer a:hover,
+.footer a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+
+.bg-teal {
+    background-color: #009688;
+}
+
+.bg-dark-green {
+    background-color: #004d40;
+}
+
+.bg-light-teal {
+    background-color: #e0f2f1;
+}
+
+.text-teal {
+    color: #009688;
+}
+
+.text-dark-green {
+    color: #004d40;
+}
+
+.border-teal {
+    border-color: #009688;
+}
+
+.border-dark-green {
+    border-color: #004d40;
+}
+
+/* ============================================
+   RESPONSIVE ADJUSTMENTS
+   ============================================ */
+
+@media (max-width: 768px) {
+    #ph_site_cat_menu .header {
+        padding: 15px;
+        font-size: 14px;
+    }
+    
+    #ph_site_cat_menu .item a {
+        font-size: 13px;
+        line-height: 32px;
+        padding-left: 20px;
+        padding-right: 35px;
+    }
+    
+    #ph_site_cat_menu .subitem a {
+        font-size: 13px;
+        line-height: 35px;
+        padding-left: 25px;
+    }
+    
+    .site-body-sidebar {
+        margin-top: 30px;
+        border-left: none;
+        border-top: 4px solid #009688;
+    }
+}
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.site-body-sidebar {
+    animation: slideInLeft 0.3s ease-out;
+}
+
+/* ============================================
+   ACCESSIBILITY
+   ============================================ */
+
+/* Ensure sufficient color contrast */
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #009688;
+    outline-offset: 2px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: more) {
+    #ph_site_cat_menu .item a {
+        font-weight: 600;
+    }
+    
+    #ph_site_cat_menu .subitem a {
+        font-weight: 500;
+    }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    #ph_site_cat_menu .item,
+    #ph_site_cat_menu .subitem,
+    .site-body-sidebar,
+    a, button {
+        transition: none !important;
+        animation: none !important;
+    }
+}
